@@ -38,7 +38,7 @@ except ImportError as e:
 
 # 🔐 LEGGI DA VARIABILI AMBIENTE - SICURO!
 TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN')
-CHANNEL_LINK = "https://t.me/pornchannelxx"
+CHANNEL_LINK = "https://t.me/+7jc65pO0-y05M2Rk"
 PAYPAL_LINK = "https://www.paypal.me/BotAi36"
 ADMIN_ID = 1311131640
 
